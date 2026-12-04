@@ -20,3 +20,14 @@ Biblioteca Java e calculadora de terminal para operações com matrizes. O proje
 Em um projeto acadêmico de dados, usei árvores de decisão em Python para estudar a previsão de perda de clientes. Também sou cofundador e diretor de projetos da **Volens Empresa Júnior**, iniciativa estudantil em fase de estruturação.
 
 [LinkedIn](https://www.linkedin.com/in/daniel-palumbo-b5aa7a289/) · [Todos os repositórios](https://github.com/palumbos?tab=repositories)
+
+## 📊 Métricas e Stack no GitHub
+
+<p align="center">
+  <a href="https://github.com/palumbos">
+    <img height="165px" src="https://github-stats-extended.vercel.app/api?username=palumbos&show_icons=true&include_all_commits=true&hide_border=true&theme_light=light_github&theme_dark=dark_github" alt="Estatísticas do GitHub" />
+  </a>
+  <a href="https://github.com/palumbos">
+    <img height="165px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=palumbos&layout=compact&langs_count=6&hide=html,css&hide_border=true&theme_light=light_github&theme_dark=dark_github" alt="Linguagens mais utilizadas" />
+  </a>
+</p>
