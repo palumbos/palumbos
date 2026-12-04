@@ -12,17 +12,17 @@
   <defs>
     <clipPath id="command-clip"><rect class="command-mask" x="70" y="196" width="690" height="33"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="898" height="294" rx="20" fill="#0f1c30" stroke="#304763" stroke-width="2"/>
-  <text x="33" y="38" fill="#87dcf1" font-family="Consolas, monospace" font-size="16">@palumbos</text>
-  <text x="30" y="94" fill="#f2f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Daniel Palumbo</text>
-  <text x="33" y="126" fill="#bccde6" font-family="Segoe UI, Arial, sans-serif" font-size="20">Ciência da Computação · IFSC Lages</text>
-  <rect x="30" y="153" width="839" height="110" rx="11" fill="#11192a" stroke="#425673"/>
-  <path d="M31 191h837" stroke="#344762"/>
-  <circle cx="51" cy="171" r="3.5" fill="#79c6e9"/><circle cx="66" cy="171" r="3.5" fill="#a9b7f8"/><circle cx="81" cy="171" r="3.5" fill="#82dab5"/>
+  <rect x="1" y="1" width="898" height="294" rx="20" fill="#282a36" stroke="#6272a4" stroke-width="2"/>
+  <text x="33" y="38" fill="#bd93f9" font-family="Consolas, monospace" font-size="16">@palumbos</text>
+  <text x="30" y="94" fill="#f8f8f2" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Daniel Palumbo</text>
+  <text x="33" y="126" fill="#ded9ef" font-family="Segoe UI, Arial, sans-serif" font-size="20">Ciência da Computação · IFSC Lages</text>
+  <rect x="30" y="153" width="839" height="110" rx="11" fill="#21222c" stroke="#6272a4"/>
+  <path d="M31 191h837" stroke="#44475a"/>
+  <circle cx="51" cy="171" r="3.5" fill="#ff79c6"/><circle cx="66" cy="171" r="3.5" fill="#bd93f9"/><circle cx="81" cy="171" r="3.5" fill="#50fa7b"/>
   <g font-family="Consolas, monospace">
-    <text x="106" y="177" fill="#becfea" font-size="16">MatrixCalculator</text>
-    <text x="49" y="220" fill="#7fd8ad" font-size="18">$</text>
-    <text x="70" y="220" fill="#f4f7ff" font-size="18" textLength="671" lengthAdjust="spacing" clip-path="url(#command-clip)">java -jar MatrixCalculator-1.0-SNAPSHOT.jar determinante "4 1; 2 3"</text>
-    <text x="70" y="247" fill="#7fd8ad" font-size="18" font-weight="700" class="result">10.0</text>
+    <text x="106" y="177" fill="#ded9ef" font-size="16">MatrixCalculator</text>
+    <text x="49" y="220" fill="#50fa7b" font-size="18">$</text>
+    <text x="70" y="220" fill="#f8f8f2" font-size="18" textLength="671" lengthAdjust="spacing" clip-path="url(#command-clip)">java -jar MatrixCalculator-1.0-SNAPSHOT.jar determinante "4 1; 2 3"</text>
+    <text x="70" y="247" fill="#50fa7b" font-size="18" font-weight="700" class="result">10.0</text>
   </g>
 </svg>

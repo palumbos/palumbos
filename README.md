@@ -25,9 +25,9 @@ Em um projeto acadêmico de dados, usei árvores de decisão em Python para estu
 
 <p align="center">
   <a href="https://github.com/palumbos">
-    <img height="165px" src="https://github-stats-extended.vercel.app/api?username=palumbos&show_icons=true&include_all_commits=true&hide_border=true&theme_light=light_github&theme_dark=dark_github" alt="Estatísticas do GitHub" />
+    <img height="165px" src="https://github-stats-extended.vercel.app/api?username=palumbos&show_icons=true&include_all_commits=true&hide=stars&hide_rank=true&card_width=360&custom_title=Atividade%20no%20GitHub&hide_border=true&theme_light=light_github&theme_dark=dracula&title_color_light=6f42c1&locale=pt-br" alt="Atividade no GitHub" />
   </a>
   <a href="https://github.com/palumbos">
-    <img height="165px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=palumbos&layout=compact&langs_count=6&hide=html,css&hide_border=true&theme_light=light_github&theme_dark=dark_github" alt="Linguagens mais utilizadas" />
+    <img height="165px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=palumbos&layout=compact&langs_count=6&hide=html,css&hide_border=true&theme_light=light_github&theme_dark=dracula&title_color_light=6f42c1&locale=pt-br" alt="Linguagens mais utilizadas" />
   </a>
 </p>
